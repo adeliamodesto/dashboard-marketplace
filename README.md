@@ -2,7 +2,7 @@
 
 Projeto de análise de dados com **SQL, Python, Excel e Power BI** sobre a operação multicanal de uma loja fictícia de utilidades domésticas (Casa Clara Utilidades). Os dados são gerados por script e não pertencem a nenhuma empresa real. A lógica de custos (comissão, taxa fixa por item, frete do vendedor e Ads) segue a forma como os marketplaces cobram no Brasil.
 
-![Margem por canal](img/margem_por_canal.png)
+![Margem por canal](margem_por_canal.png)
 
 ## Problema
 
@@ -10,12 +10,12 @@ A loja vende em cinco canais (Mercado Livre, Shopee, Amazon, Magalu e loja próp
 
 ## O que fiz
 
-1. **Modelagem dos dados** em estrela no SQLite: pedidos, itens, produtos, canais e Ads ([sql/01_schema.sql](sql/01_schema.sql)).
-2. **Cálculo da margem por item** com comissão, taxa fixa, frete rateado pelo valor do item e Ads rateado pela receita do canal no mês ([sql/02_views.sql](sql/02_views.sql)).
-3. **Cinco perguntas de negócio em SQL** ([sql/03_analises.sql](sql/03_analises.sql)): resultado por canal, curva ABC, SKUs com prejuízo, preço mínimo para 10% de margem e evolução mensal.
-4. **Simulação em Python** de reprecificação com elasticidade de preço e regra de saída do canal ([python/simulacao_precos.py](python/simulacao_precos.py)).
-5. **Planilha em Excel** com resumo por canal em fórmulas (SOMASES) sobre a base ([outputs/analise_marketplace.xlsx](outputs/analise_marketplace.xlsx)).
-6. **Painel no Power BI** com as medidas DAX documentadas ([dax/medidas.md](dax/medidas.md)).
+1. **Modelagem dos dados** em estrela no SQLite: pedidos, itens, produtos, canais e Ads ([sql/01_schema.sql](01_schema.sql)).
+2. **Cálculo da margem por item** com comissão, taxa fixa, frete rateado pelo valor do item e Ads rateado pela receita do canal no mês ([sql/02_views.sql](02_views.sql)).
+3. **Cinco perguntas de negócio em SQL** ([sql/03_analises.sql](03_analises.sql)): resultado por canal, curva ABC, SKUs com prejuízo, preço mínimo para 10% de margem e evolução mensal.
+4. **Simulação em Python** de reprecificação com elasticidade de preço e regra de saída do canal ([python/simulacao_precos.py](simulacao_precos.py)).
+5. **Planilha em Excel** com resumo por canal em fórmulas (SOMASES) sobre a base ([outputs/analise_marketplace.xlsx](analise_marketplace.xlsx)).
+6. **Painel no Power BI** com as medidas DAX documentadas ([dax/medidas.md](medidas.md)).
 
 ## O que a análise encontrou
 
@@ -27,7 +27,7 @@ A loja vende em cinco canais (Mercado Livre, Shopee, Amazon, Magalu e loja próp
 | O Ads do Mercado Livre e da Shopee está concentrado em produtos que dão prejuízo | Mop giratório e tábua de corte |
 | 13 dos 26 SKUs fazem 80% do faturamento | Curva A |
 
-![Curva ABC](img/curva_abc.png)
+![Curva ABC](curva_abc.png)
 
 ## Resultado (simulação)
 
@@ -45,28 +45,28 @@ Regra aplicada: nenhum SKU abaixo de 10% de margem depois dos Ads em nenhum cana
 
 **A loja abriria mão de 20% do faturamento que dava prejuízo para ganhar 52% a mais de margem em reais.** As premissas (elasticidade de 1,2 e limite de 30% de aumento) ficam no topo do script e podem ser ajustadas.
 
-![Simulação antes e depois](img/simulacao_antes_depois.png)
+![Simulação antes e depois](simulacao_antes_depois.png)
 
 ## Como rodar
 
 ```bash
-python gerar_dados.py              # gera data/*.csv e data/marketplace.db
-python python/simulacao_precos.py  # gera outputs/simulacao_*.csv
+python gerar_dados.py         # gera os CSVs e marketplace.db
+python simulacao_precos.py    # gera simulacao_*.csv
 ```
 
-As consultas de `sql/03_analises.sql` rodam em qualquer cliente SQLite (DB Browser for SQLite, DBeaver) depois de executar `sql/02_views.sql`.
+As consultas de `03_analises.sql` rodam em qualquer cliente SQLite (DB Browser for SQLite, DBeaver) depois de executar `02_views.sql`.
 
-## Estrutura
+## Arquivos
 
-```
-data/       base fictícia em CSV e SQLite
-sql/        modelo, visões e análises
-python/     simulação de preços
-dax/        medidas do Power BI
-outputs/    resultados e planilha Excel
-docs/       dicionário de dados e roteiro do painel
-img/        gráficos do README
-```
+| Tipo | Arquivos |
+|---|---|
+| Dados fictícios | produtos.csv, canais.csv, pedidos.csv, itens_pedido.csv, ads.csv, marketplace.db |
+| SQL | 01_schema.sql, 02_views.sql, 03_analises.sql |
+| Python | gerar_dados.py, simulacao_precos.py |
+| Power BI | medidas.md, roteiro_power_bi.md |
+| Resultados | analise_marketplace.xlsx, base_itens.csv, simulacao_resumo.csv, simulacao_por_sku_canal.csv |
+| Documentação | dicionario_dados.md |
+| Gráficos | margem_por_canal.png, curva_abc.png, simulacao_antes_depois.png |
 
 ## Autora
 
