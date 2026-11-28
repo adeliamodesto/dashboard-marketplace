@@ -6,7 +6,7 @@ Premissas (ajuste aqui):
 - LIMITE_AUMENTO: acima disso não se reprecifica; o item sai do canal (ou vira kit)
   e a fatia de Ads dele deixa de ser gasta
 - Nos itens reprecificados, o Ads em reais fica igual (cenário conservador)
-Saída: outputs/simulacao_resumo.csv e outputs/simulacao_por_sku_canal.csv
+Saída: simulacao_resumo.csv e simulacao_por_sku_canal.csv (na mesma pasta)
 """
 import os, sqlite3, csv
 
@@ -14,10 +14,9 @@ MARGEM_ALVO = 0.10
 ELASTICIDADE = 1.2
 LIMITE_AUMENTO = 0.30
 
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-con = sqlite3.connect(os.path.join(BASE, "data", "marketplace.db"))
-con.executescript(open(os.path.join(BASE, "sql", "02_views.sql"), encoding="utf-8").read())
-os.makedirs(os.path.join(BASE, "outputs"), exist_ok=True)
+BASE = os.path.dirname(os.path.abspath(__file__))
+con = sqlite3.connect(os.path.join(BASE, "marketplace.db"))
+con.executescript(open(os.path.join(BASE, "02_views.sql"), encoding="utf-8").read())
 
 linhas = con.execute("""
 SELECT v.sku, v.produto, v.canal, SUM(v.qtd), SUM(v.receita), SUM(v.custo_produto), SUM(v.taxa_fixa),
@@ -52,7 +51,7 @@ for sku, prod, canal, un, rec, custo, taxa, frete, ads, com in linhas:
     depois["receita"] += rec2
     depois["margem"] += margem2
 
-with open(os.path.join(BASE, "outputs", "simulacao_por_sku_canal.csv"), "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(BASE, "simulacao_por_sku_canal.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow(["sku", "produto", "canal", "acao", "preco_atual", "preco_minimo", "unidades_antes", "unidades_depois",
                 "margem_antes", "margem_depois"])
@@ -66,7 +65,7 @@ resumo = [
     ["combinacoes_reprecificadas", "", sum(1 for d in detalhe if d[3] == "Reprecificar")],
     ["combinacoes_retiradas_ou_kit", "", sum(1 for d in detalhe if d[3] != "Reprecificar")],
 ]
-with open(os.path.join(BASE, "outputs", "simulacao_resumo.csv"), "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(BASE, "simulacao_resumo.csv"), "w", newline="", encoding="utf-8") as f:
     csv.writer(f).writerows(resumo)
 for r in resumo:
     print(r)
