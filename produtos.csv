@@ -1,0 +1,27 @@
+sku,produto,categoria,custo_unit,preco_lista
+CC001,Kit potes herméticos 10 pç,Cozinha,38.53,66.37
+CC002,Escorredor de louça inox,Cozinha,40.84,96.5
+CC003,Jogo de facas 6 pç,Cozinha,57.16,101.64
+CC004,"Panela de pressão 4,5 L",Cozinha,74.33,140.99
+CC005,Tábua de corte bambu,Cozinha,8.57,11.83
+CC006,Porta-temperos giratório,Cozinha,36.16,68.65
+CC007,Caixa organizadora 30 L,Organização,49.49,84.42
+CC008,Cabide veludo 50 un,Organização,40.79,81.83
+CC009,Organizador de gaveta 6 pç,Organização,23.01,46.09
+CC010,Sapateira 4 andares,Organização,44.14,108.71
+CC011,Cesto multiuso trançado,Organização,28.86,68.02
+CC012,Mop giratório com balde,Limpeza,54.46,75.15
+CC013,Rodo mágico,Limpeza,14.46,32.63
+CC014,Kit escovas limpeza 5 pç,Limpeza,16.12,37.63
+CC015,Pano microfibra 10 un,Limpeza,17.51,34.33
+CC016,Kit banheiro 4 pç,Banheiro,29.2,52.29
+CC017,Toalheiro inox,Banheiro,34.46,69.9
+CC018,Tapete antiderrapante,Banheiro,18.45,35.8
+CC019,Porta-shampoo de canto,Banheiro,24.36,33.62
+CC020,Jogo americano 6 un,Mesa,26.6,49.13
+CC021,Jogo de copos 6 un,Mesa,33.57,76.41
+CC022,Aparelho de jantar 20 pç,Mesa,122.22,300.49
+CC023,Garrafa térmica 1 L,Mesa,42.81,74.01
+CC024,Fita LED 5 m,Iluminação,20.51,38.76
+CC025,Luminária de mesa LED,Iluminação,40.47,80.26
+CC026,Lâmpada LED 9 W kit 10,Iluminação,34.63,87.37

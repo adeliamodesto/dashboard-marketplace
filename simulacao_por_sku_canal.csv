@@ -1,0 +1,72 @@
+sku,produto,canal,acao,preco_atual,preco_minimo,unidades_antes,unidades_depois,margem_antes,margem_depois
+CC005,Tábua de corte bambu,Mercado Livre,Retirar do canal ou montar kit,11.6,31.51,501,0,-5733.2,0.0
+CC012,Mop giratório com balde,Mercado Livre,Retirar do canal ou montar kit,73.72,105.3,428,0,-5413.0,0.0
+CC024,Fita LED 5 m,Mercado Livre,Retirar do canal ou montar kit,37.95,51.54,897,0,-4324.42,0.0
+CC018,Tapete antiderrapante,Mercado Livre,Retirar do canal ou montar kit,35.0,47.49,948,0,-4197.98,0.0
+CC019,Porta-shampoo de canto,Mercado Livre,Retirar do canal ou montar kit,33.09,56.67,280,0,-3263.75,0.0
+CC012,Mop giratório com balde,Shopee,Retirar do canal ou montar kit,73.65,96.14,284,0,-1790.75,0.0
+CC005,Tábua de corte bambu,Shopee,Retirar do canal ou montar kit,11.6,20.67,332,0,-1445.0,0.0
+CC013,Rodo mágico,Mercado Livre,Retirar do canal ou montar kit,31.96,41.8,458,0,-1392.44,0.0
+CC012,Mop giratório com balde,Magalu,Retirar do canal ou montar kit,73.59,111.58,89,0,-1303.18,0.0
+CC005,Tábua de corte bambu,Magalu,Retirar do canal ou montar kit,11.66,30.64,122,0,-1201.28,0.0
+CC019,Porta-shampoo de canto,Shopee,Retirar do canal ou montar kit,32.92,46.78,192,0,-980.9,0.0
+CC024,Fita LED 5 m,Magalu,Retirar do canal ou montar kit,38.06,52.69,182,0,-842.6,0.0
+CC012,Mop giratório com balde,Amazon,Retirar do canal ou montar kit,73.47,96.95,103,0,-798.56,0.0
+CC005,Tábua de corte bambu,Amazon,Retirar do canal ou montar kit,11.61,21.98,137,0,-755.68,0.0
+CC019,Porta-shampoo de canto,Magalu,Retirar do canal ou montar kit,32.98,59.29,63,0,-748.71,0.0
+CC018,Tapete antiderrapante,Magalu,Retirar do canal ou montar kit,35.07,48.78,167,0,-740.23,0.0
+CC015,Pano microfibra 10 un,Mercado Livre,Retirar do canal ou montar kit,33.58,46.44,131,0,-624.0,0.0
+CC019,Porta-shampoo de canto,Amazon,Retirar do canal ou montar kit,33.02,48.25,79,0,-518.01,0.0
+CC001,Kit potes herméticos 10 pç,Mercado Livre,Reprecificar,64.94,80.18,153,110,-481.86,766.07
+CC016,Kit banheiro 4 pç,Mercado Livre,Reprecificar,51.0,65.05,113,76,-431.38,407.3
+CC020,Jogo americano 6 un,Mercado Livre,Reprecificar,48.24,60.9,132,90,-421.24,462.99
+CC007,Caixa organizadora 30 L,Mercado Livre,Reprecificar,82.89,97.67,344,270,-372.82,2427.68
+CC005,Tábua de corte bambu,Loja própria,Retirar do canal ou montar kit,11.58,17.11,96,0,-290.54,0.0
+CC013,Rodo mágico,Magalu,Retirar do canal ou montar kit,32.0,42.55,96,0,-276.69,0.0
+CC007,Caixa organizadora 30 L,Magalu,Reprecificar,82.19,102.89,68,47,-256.44,388.41
+CC009,Organizador de gaveta 6 pç,Mercado Livre,Reprecificar,44.98,55.08,110,80,-210.8,390.45
+CC023,Garrafa térmica 1 L,Mercado Livre,Reprecificar,72.39,86.15,135,104,-199.25,817.19
+CC020,Jogo americano 6 un,Magalu,Retirar do canal ou montar kit,47.94,64.32,33,0,-153.04,0.0
+CC016,Kit banheiro 4 pç,Magalu,Retirar do canal ou montar kit,51.82,67.54,33,0,-126.21,0.0
+CC001,Kit potes herméticos 10 pç,Magalu,Reprecificar,65.16,84.17,22,14,-99.33,88.3
+CC023,Garrafa térmica 1 L,Magalu,Reprecificar,73.04,89.73,38,28,-93.77,207.01
+CC015,Pano microfibra 10 un,Magalu,Retirar do canal ou montar kit,33.52,47.6,17,0,-82.21,0.0
+CC014,Kit escovas limpeza 5 pç,Mercado Livre,Reprecificar,36.83,43.42,120,94,-57.52,375.55
+CC009,Organizador de gaveta 6 pç,Magalu,Reprecificar,44.99,56.37,23,16,-47.25,71.3
+CC006,Porta-temperos giratório,Magalu,Reprecificar,67.51,80.07,42,33,-23.46,230.25
+CC014,Kit escovas limpeza 5 pç,Magalu,Reprecificar,36.81,45.67,16,11,-22.79,41.99
+CC019,Porta-shampoo de canto,Loja própria,Reprecificar,32.75,37.45,58,48,-15.71,169.02
+CC016,Kit banheiro 4 pç,Amazon,Reprecificar,50.72,58.29,30,25,7.29,133.95
+CC003,Jogo de facas 6 pç,Magalu,Reprecificar,100.21,117.23,32,25,7.62,266.77
+CC015,Pano microfibra 10 un,Amazon,Reprecificar,33.55,37.33,31,27,28.46,95.99
+CC008,Cabide veludo 50 un,Magalu,Reprecificar,78.47,87.9,28,24,66.44,197.98
+CC014,Kit escovas limpeza 5 pç,Amazon,Reprecificar,36.98,37.36,26,26,89.84,95.69
+CC017,Toalheiro inox,Magalu,Reprecificar,68.58,75.9,37,32,96.27,232.54
+CC001,Kit potes herméticos 10 pç,Amazon,Reprecificar,65.43,70.44,39,35,130.68,243.15
+CC020,Jogo americano 6 un,Amazon,Reprecificar,48.43,52.18,56,51,135.58,258.56
+CC025,Luminária de mesa LED,Magalu,Reprecificar,78.67,86.61,43,38,140.44,311.95
+CC006,Porta-temperos giratório,Mercado Livre,Reprecificar,67.24,76.72,202,168,143.65,1216.32
+CC024,Fita LED 5 m,Amazon,Reprecificar,37.93,42.72,240,204,172.83,826.03
+CC009,Organizador de gaveta 6 pç,Amazon,Reprecificar,45.1,45.32,42,42,183.7,189.04
+CC015,Pano microfibra 10 un,Shopee,Reprecificar,33.52,35.29,81,76,184.15,264.35
+CC020,Jogo americano 6 un,Shopee,Reprecificar,47.71,50.23,64,60,206.88,297.21
+CC001,Kit potes herméticos 10 pç,Shopee,Reprecificar,64.76,70.23,66,59,208.75,406.26
+CC021,Jogo de copos 6 un,Magalu,Reprecificar,74.67,75.19,33,33,236.56,245.55
+CC016,Kit banheiro 4 pç,Shopee,Reprecificar,51.24,54.88,82,75,239.38,403.52
+CC011,Cesto multiuso trançado,Magalu,Reprecificar,65.81,66.62,40,39,244.36,261.57
+CC023,Garrafa térmica 1 L,Amazon,Reprecificar,72.88,75.74,49,47,265.76,350.19
+CC004,"Panela de pressão 4,5 L",Magalu,Reprecificar,139.92,149.04,33,30,288.83,441.2
+CC018,Tapete antiderrapante,Amazon,Reprecificar,35.12,38.56,264,233,338.99,868.47
+CC007,Caixa organizadora 30 L,Amazon,Reprecificar,82.84,89.71,91,82,351.86,715.28
+CC023,Garrafa térmica 1 L,Shopee,Reprecificar,72.58,77.17,88,81,393.59,617.14
+CC006,Porta-temperos giratório,Amazon,Reprecificar,67.3,67.62,61,61,397.74,409.71
+CC017,Toalheiro inox,Mercado Livre,Reprecificar,68.74,74.45,126,113,409.76,822.75
+CC003,Jogo de facas 6 pç,Amazon,Reprecificar,99.79,100.39,44,44,422.22,437.94
+CC012,Mop giratório com balde,Loja própria,Reprecificar,73.75,77.06,102,96,495.08,735.13
+CC008,Cabide veludo 50 un,Mercado Livre,Reprecificar,79.87,83.23,96,91,562.02,750.52
+CC003,Jogo de facas 6 pç,Mercado Livre,Reprecificar,100.15,110.21,164,144,598.68,1535.64
+CC003,Jogo de facas 6 pç,Shopee,Reprecificar,99.77,100.77,84,83,786.96,834.58
+CC007,Caixa organizadora 30 L,Shopee,Reprecificar,82.53,88.29,241,221,1147.1,1912.35
+CC025,Luminária de mesa LED,Mercado Livre,Reprecificar,78.49,83.36,242,224,1150.73,1834.35
+CC018,Tapete antiderrapante,Shopee,Reprecificar,35.06,36.97,532,497,1246.35,1812.85
+CC024,Fita LED 5 m,Shopee,Reprecificar,38.11,40.28,564,526,1406.02,2086.68
