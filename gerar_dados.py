@@ -1,12 +1,12 @@
 """Gera a base fictícia do projeto dashboard-marketplace.
 Loja fictícia: Casa Clara Utilidades (não existe). 12 meses, 5 canais.
-Saída: data/*.csv e data/marketplace.db (SQLite).
+Saída: os CSVs e marketplace.db (SQLite), na mesma pasta do script.
 """
 import csv, random, sqlite3, os
 from datetime import date, timedelta
 
 random.seed(42)
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+OUT = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
 
 canais = [
@@ -117,7 +117,7 @@ db = os.path.join(OUT, "marketplace.db")
 if os.path.exists(db):
     os.remove(db)
 con = sqlite3.connect(db)
-con.executescript(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sql", "01_schema.sql"), encoding="utf-8").read())
+con.executescript(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "01_schema.sql"), encoding="utf-8").read())
 for tabela, arq in (("produtos", "produtos.csv"), ("canais", "canais.csv"), ("pedidos", "pedidos.csv"),
                     ("itens_pedido", "itens_pedido.csv"), ("ads", "ads.csv")):
     with open(os.path.join(OUT, arq), encoding="utf-8") as f:
